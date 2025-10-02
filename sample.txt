@@ -1,0 +1,3 @@
+Hello, Java Internship!
+This is File Handling Task.
+Added new line to file.
